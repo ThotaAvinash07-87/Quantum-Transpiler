@@ -1,0 +1,6 @@
+circuit,logical_gates,logical_cost,phys_2q_gates,phys_depth,phys_total_ops
+3Q_NAND_Naive,6,55,9,31,38
+3Q_Half_Adder_Naive,6,82,8,29,35
+3Q_Fredkin_MUX,3,70,10,35,41
+4Q_Full_Adder_Standard,5,130,17,55,71
+4Q_Full_Adder_Peres,4,120,14,46,65
